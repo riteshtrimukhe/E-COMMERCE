@@ -1,0 +1,475 @@
+/* Import Google Fonts for consistency */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+.descriptionbox {
+    margin: 4rem auto;
+    max-width: 1200px;
+    padding: 0 2rem;
+    font-family: 'Poppins', sans-serif;
+    animation: fadeInUp 1s ease-out;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.descriptionbox-navigator {
+    display: flex;
+    align-items: center;
+    margin-bottom: 2rem;
+    background: #ffffff;
+    border-radius: 15px 15px 0 0;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    border: 1px solid rgba(255, 65, 65, 0.1);
+    animation: slideInDown 1s ease-out 0.2s both;
+}
+
+@keyframes slideInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.descriptionbox-nav-box {
+    padding: 1.5rem 2.5rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    background: transparent;
+    color: #2c3e50;
+    border: none;
+    outline: none;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    min-width: 150px;
+    text-align: center;
+}
+
+.descriptionbox-nav-box:first-child {
+    background: linear-gradient(135deg, #ff4141, #8c1212);
+    color: white;
+    box-shadow: 0 4px 15px rgba(255, 65, 65, 0.3);
+    transform: translateY(-2px);
+}
+
+.descriptionbox-nav-box:first-child::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #ffffff, rgba(255, 255, 255, 0.5), #ffffff);
+}
+
+.descriptionbox-nav-box.fade {
+    opacity: 0.7;
+    background: rgba(255, 65, 65, 0.05);
+    transition: all 0.3s ease;
+}
+
+.descriptionbox-nav-box.fade:hover {
+    opacity: 1;
+    background: rgba(255, 65, 65, 0.1);
+    color: #ff4141;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(255, 65, 65, 0.2);
+}
+
+.descriptionbox-nav-box:hover {
+    background: linear-gradient(135deg, #8c1212, #ff4141);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(255, 65, 65, 0.4);
+}
+
+.descriptionbox-nav-box::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s ease;
+}
+
+.descriptionbox-nav-box:hover::before {
+    left: 100%;
+}
+
+.descriptionbox-description {
+    background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+    padding: 3rem;
+    border-radius: 0 0 20px 20px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(255, 65, 65, 0.1);
+    border-top: none;
+    position: relative;
+    overflow: hidden;
+    animation: slideInUp 1s ease-out 0.4s both;
+}
+
+@keyframes slideInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.descriptionbox-description::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #ff4141, #8c1212, #ff4141);
+    animation: shimmer 2s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+    0%, 100% {
+        opacity: 0.7;
+        transform: scaleX(1);
+    }
+    50% {
+        opacity: 1;
+        transform: scaleX(1.02);
+    }
+}
+
+.descriptionbox-description::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255, 65, 65, 0.03) 0%, transparent 70%);
+    animation: rotate 20s linear infinite;
+    z-index: 0;
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.descriptionbox-description p {
+    color: #34495e;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin: 0 0 2rem 0;
+    text-align: justify;
+    font-weight: 400;
+    position: relative;
+    z-index: 1;
+    transition: all 0.3s ease;
+    padding: 1rem;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.5);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.descriptionbox-description p:last-child {
+    margin-bottom: 0;
+}
+
+.descriptionbox-description p:hover {
+    background: rgba(255, 65, 65, 0.05);
+    border-color: rgba(255, 65, 65, 0.2);
+    transform: translateX(5px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Add decorative elements */
+.descriptionbox-description p:first-child::before {
+    content: '"';
+    position: absolute;
+    top: -10px;
+    left: -5px;
+    font-size: 3rem;
+    color: rgba(255, 65, 65, 0.3);
+    font-weight: bold;
+    line-height: 1;
+}
+
+.descriptionbox-description p:last-child::after {
+    content: '"';
+    position: absolute;
+    bottom: -20px;
+    right: 10px;
+    font-size: 3rem;
+    color: rgba(255, 65, 65, 0.3);
+    font-weight: bold;
+    line-height: 1;
+}
+
+/* Add reading indicator */
+.descriptionbox-description {
+    position: relative;
+}
+
+.descriptionbox-description::before {
+    content: '📝 Product Description';
+    position: absolute;
+    top: -15px;
+    left: 2rem;
+    background: linear-gradient(135deg, #ff4141, #8c1212);
+    color: white;
+    padding: 0.5rem 1.5rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    box-shadow: 0 4px 15px rgba(255, 65, 65, 0.3);
+    z-index: 2;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-5px);
+    }
+    60% {
+        transform: translateY(-3px);
+    }
+}
+
+/* Responsive Design */
+@media screen and (max-width: 1200px) {
+    .descriptionbox {
+        margin: 3rem auto;
+        padding: 0 1.5rem;
+    }
+    
+    .descriptionbox-description {
+        padding: 2.5rem;
+    }
+    
+    .descriptionbox-description p {
+        font-size: 1rem;
+        line-height: 1.7;
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    .descriptionbox {
+        margin: 2.5rem auto;
+        padding: 0 1rem;
+    }
+    
+    .descriptionbox-nav-box {
+        padding: 1.25rem 2rem;
+        font-size: 1rem;
+        min-width: 130px;
+    }
+    
+    .descriptionbox-description {
+        padding: 2rem;
+    }
+    
+    .descriptionbox-description p {
+        font-size: 0.95rem;
+        padding: 0.8rem;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .descriptionbox {
+        margin: 2rem auto;
+        padding: 0 0.75rem;
+    }
+    
+    .descriptionbox-navigator {
+        flex-direction: column;
+        border-radius: 15px;
+        margin-bottom: 1rem;
+    }
+    
+    .descriptionbox-nav-box {
+        width: 100%;
+        padding: 1rem 1.5rem;
+        font-size: 0.95rem;
+        min-width: auto;
+    }
+    
+    .descriptionbox-nav-box:first-child {
+        border-radius: 15px 15px 0 0;
+    }
+    
+    .descriptionbox-nav-box.fade {
+        border-radius: 0 0 15px 15px;
+    }
+    
+    .descriptionbox-description {
+        padding: 1.5rem;
+        border-radius: 15px;
+        border: 1px solid rgba(255, 65, 65, 0.1);
+    }
+    
+    .descriptionbox-description::before {
+        content: '📝 Description';
+        left: 1rem;
+        font-size: 0.8rem;
+        padding: 0.4rem 1rem;
+    }
+    
+    .descriptionbox-description p {
+        font-size: 0.9rem;
+        line-height: 1.6;
+        text-align: left;
+        padding: 0.6rem;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .descriptionbox {
+        margin: 1.5rem auto;
+        padding: 0 0.5rem;
+    }
+    
+    .descriptionbox-nav-box {
+        padding: 0.8rem 1rem;
+        font-size: 0.85rem;
+        letter-spacing: 0.5px;
+    }
+    
+    .descriptionbox-description {
+        padding: 1rem;
+    }
+    
+    .descriptionbox-description::before {
+        font-size: 0.7rem;
+        padding: 0.3rem 0.8rem;
+        top: -12px;
+    }
+    
+    .descriptionbox-description p {
+        font-size: 0.85rem;
+        line-height: 1.5;
+        padding: 0.5rem;
+        margin: 0 0 1rem 0;
+    }
+    
+    .descriptionbox-description p:first-child::before,
+    .descriptionbox-description p:last-child::after {
+        display: none;
+    }
+}
+
+/* Accessibility improvements */
+.descriptionbox-nav-box:focus {
+    outline: 3px solid rgba(255, 65, 65, 0.5);
+    outline-offset: 2px;
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+    .descriptionbox,
+    .descriptionbox-navigator,
+    .descriptionbox-description,
+    .descriptionbox-description::after,
+    .descriptionbox-description::before {
+        animation: none;
+    }
+    
+    .descriptionbox-nav-box,
+    .descriptionbox-description p {
+        transition: none;
+    }
+}
+
+/* High contrast mode */
+@media (prefers-contrast: high) {
+    .descriptionbox-navigator {
+        background: #ffffff;
+        border: 2px solid #000000;
+    }
+    
+    .descriptionbox-nav-box:first-child {
+        background: #000000;
+        color: #ffffff;
+    }
+    
+    .descriptionbox-nav-box.fade {
+        background: #ffffff;
+        color: #000000;
+        border: 1px solid #000000;
+    }
+    
+    .descriptionbox-description {
+        background: #ffffff;
+        border: 2px solid #000000;
+    }
+    
+    .descriptionbox-description p {
+        background: #ffffff;
+        border: 1px solid #000000;
+        color: #000000;
+    }
+}
+
+/* Print styles */
+@media print {
+    .descriptionbox {
+        margin: 2rem 0;
+        padding: 0;
+        box-shadow: none;
+    }
+    
+    .descriptionbox-navigator {
+        background: #f8f9fa;
+        box-shadow: none;
+        border: 1px solid #ccc;
+    }
+    
+    .descriptionbox-nav-box:first-child {
+        background: #333;
+        color: #fff;
+    }
+    
+    .descriptionbox-description {
+        background: #fff;
+        box-shadow: none;
+        border: 1px solid #ccc;
+    }
+    
+    .descriptionbox-description p {
+        background: transparent;
+        border: none;
+        box-shadow: none;
+        color: #000;
+    }
+    
+    .descriptionbox-description::before,
+    .descriptionbox-description::after {
+        display: none;
+    }
+}
